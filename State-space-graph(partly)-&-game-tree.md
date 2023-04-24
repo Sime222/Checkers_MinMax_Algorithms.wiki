@@ -1,9 +1,11 @@
 State space graph(partly) & game tree with an example of Min-Max algorithm:
 
 
-![st](https://user-images.githubusercontent.com/113437439/234011324-c84d4689-f092-43cd-9045-2fdd354f4f10.png)
+![bbb](https://user-images.githubusercontent.com/113437439/234012505-c709cf20-8550-4ec9-88a3-341fd7f4f8e6.jpg)
 
 
 
+![bbb1](https://user-images.githubusercontent.com/113437439/234012526-3936d345-b514-49b3-a7b2-1311b57692dc.jpg)
 
-![nvbv (1)](https://user-images.githubusercontent.com/113437439/234011336-3c729cbe-d00a-4011-b5f7-430d70c3dca2.png)
+
+(A better way to do the algorithm for the AI is with Alfa-Beta Pruning)
